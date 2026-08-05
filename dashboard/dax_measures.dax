@@ -1,0 +1,65 @@
+// ===============================================================================
+// DAX MEASURES FOR E-COMMERCE SALES INTELLIGENCE POWER BI DASHBOARD
+// ===============================================================================
+
+// --- CORE KPIS ---
+
+[Total Sales] = 
+SUM(orders[sales])
+
+[Total Profit] = 
+SUM(orders[profit])
+
+[Profit Margin %] = 
+DIVIDE([Total Profit], [Total Sales], 0) * 100
+
+[Total Orders] = 
+DISTINCTCOUNT(orders[order_id])
+
+[Total Unique Customers] = 
+DISTINCTCOUNT(orders[customer_name])
+
+[Total Units Sold] = 
+SUM(orders[quantity])
+
+[Average Order Value] = 
+DIVIDE([Total Sales], [Total Orders], 0)
+
+[Total Shipping Cost] = 
+SUM(orders[shipping_cost])
+
+[Average Delivery Days] = 
+AVERAGE(orders[shipping_days])
+
+[Average Discount %] = 
+AVERAGE(orders[discount]) * 100
+
+
+// --- ADVANCED YEAR-OVER-YEAR (YOY) MEASURES ---
+
+[Prior Year Sales] = 
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Dim_Date'[Date]))
+
+[YoY Sales Growth %] = 
+DIVIDE([Total Sales] - [Prior Year Sales], [Prior Year Sales], 0) * 100
+
+[Prior Year Profit] = 
+CALCULATE([Total Profit], SAMEPERIODLASTYEAR('Dim_Date'[Date]))
+
+[YoY Profit Growth %] = 
+DIVIDE([Total Profit] - [Prior Year Profit], [Prior Year Profit], 0) * 100
+
+
+// --- PROFITABILITY & RISK MEASURES ---
+
+[Unprofitable Line Items] = 
+CALCULATE(COUNTROWS(orders), orders[profit] < 0)
+
+[Loss Ratio %] = 
+DIVIDE([Unprofitable Line Items], COUNTROWS(orders), 0) * 100
+
+[Heavy Discount Sales] = 
+CALCULATE([Total Sales], orders[discount] > 0.20)
+
+[Heavy Discount Profit Loss] = 
+CALCULATE([Total Profit], orders[discount] > 0.20)

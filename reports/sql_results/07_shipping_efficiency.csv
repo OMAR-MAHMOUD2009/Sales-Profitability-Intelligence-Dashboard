@@ -1,0 +1,13 @@
+ship_mode,order_priority,total_orders,avg_shipping_days,total_shipping_cost,avg_shipping_cost_per_item,total_sales,total_profit,profit_margin_pct
+Standard Class,Medium,10648,5.1,351618.5,16.32,5318532.0,634310.91,11.93
+Standard Class,High,3414,4.3,197378.95,28.99,1692514.0,197629.26,11.68
+Second Class,Medium,2417,3.8,104325.08,21.54,1204904.0,139040.66,11.54
+Second Class,High,1998,2.9,127293.97,31.74,970132.0,104578.73,10.78
+First Class,High,1754,2.1,134544.46,39.42,830000.0,83945.89,10.11
+Standard Class,Low,1212,6.5,65633.31,27.08,567843.0,58655.85,10.33
+First Class,Medium,1188,2.3,68197.57,28.92,584153.0,68327.77,11.7
+First Class,Critical,896,2.1,105361.22,60.76,416914.0,55831.02,13.39
+Second Class,Critical,720,2.3,82493.57,56.66,390711.0,50541.66,12.94
+Same Day,High,642,0.0,50329.74,39.66,315053.0,34219.63,10.86
+Same Day,Critical,357,0.0,46969.49,63.3,178633.0,19429.01,10.88
+Same Day,Medium,350,0.0,18674.83,27.06,173516.0,22524.43,12.98

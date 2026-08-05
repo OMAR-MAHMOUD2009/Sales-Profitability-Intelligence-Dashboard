@@ -1,0 +1,26 @@
+customer_name,segment,total_orders,total_items_purchased,last_order_date,total_spend,total_profit,avg_item_value,profit_margin_pct,revenue_rank,profit_rank
+Tom Ashbrook,Home Office,30,80,2014-12-23,40489.0,6311.98,506.11,15.59,1,10
+Tamara Chand,Corporate,36,88,2014-12-04,37453.0,8672.9,425.6,23.16,2,1
+Greg Tran,Consumer,34,87,2014-12-23,35552.0,5214.13,408.64,14.67,3,20
+Christopher Conant,Consumer,39,73,2014-12-25,35187.0,5603.33,482.01,15.92,4,17
+Sean Miller,Home Office,28,50,2014-12-10,35170.0,-409.71,703.4,-1.16,5,749
+Bart Watters,Corporate,45,96,2014-11-07,32315.0,3595.89,336.61,11.13,6,87
+Natalie Fritzler,Consumer,43,95,2014-12-30,31778.0,1542.82,334.51,4.85,7,460
+Fred Hopkins,Corporate,39,82,2014-12-30,30404.0,4609.29,370.78,15.16,8,32
+Jane Waco,Corporate,40,75,2014-12-19,30288.0,6265.85,403.84,20.69,9,11
+Hunter Lopez,Consumer,24,53,2014-12-01,30246.0,7816.57,570.68,25.84,10,4
+Sanjit Engle,Consumer,39,82,2014-12-22,30143.0,6015.78,367.6,19.96,11,13
+Penelope Sewall,Home Office,33,82,2014-12-11,30083.0,4338.81,366.87,14.42,12,41
+Peter Fuller,Consumer,38,87,2014-10-09,29876.0,1063.29,343.4,3.56,13,580
+Muhammed Yedwab,Corporate,39,108,2014-12-31,29644.0,2642.65,274.48,8.91,14,192
+Raymond Buch,Consumer,29,71,2014-12-11,29601.0,8453.05,416.92,28.56,15,2
+Susan Pistek,Consumer,32,68,2014-12-25,29020.0,6484.41,426.76,22.34,16,7
+Zuschuss Carroll,Consumer,38,85,2014-12-28,28485.0,436.94,335.12,1.53,17,684
+Bill Eplett,Home Office,42,102,2014-11-26,28480.0,7410.01,279.22,26.02,18,5
+Harry Marie,Corporate,41,85,2014-12-30,28477.0,6958.29,335.02,24.43,19,6
+Art Ferguson,Consumer,45,98,2014-12-26,28183.0,2278.3,287.58,8.08,20,275
+Brosina Hoffman,Consumer,41,97,2014-12-08,28120.0,4876.94,289.9,17.34,21,27
+Eric Murdock,Consumer,45,100,2014-12-29,28085.0,3306.02,280.85,11.77,22,105
+Daniel Raglin,Home Office,41,85,2014-12-04,27932.0,6103.97,328.61,21.85,23,12
+Laura Armstrong,Corporate,46,86,2014-12-30,27864.0,3962.31,324.0,14.22,24,65
+Todd Sumrall,Corporate,37,75,2014-12-13,27775.0,5093.97,370.33,18.34,25,22
